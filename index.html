@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Valentine</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Georgia, serif;
+  background: pink;
+  text-align:center;
+}
+
+/* hide sections */
+.section{ display:none; padding:40px; }
+.show{ display:block; }
+
+/* buttons */
+button{
+  padding:15px 30px;
+  font-size:18px;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+  background:white;
+  color:#d6336c;
+  margin-top:20px;
+}
+
+/* envelope */
+.envelope{
+  width:350px;
+  height:220px;
+  background:white;
+  margin:40px auto;
+  position:relative;
+  border:2px solid #ccc;
+}
+
+.wax{
+  width:90px;
+  height:90px;
+  background:darkred;
+  border-radius:50%;
+  color:white;
+  line-height:90px;
+  font-weight:bold;
+  position:absolute;
+  top:65px;
+  left:130px;
+}
+
+/* letter */
+.letter{
+  background:#fdf1dc;
+  padding:30px;
+  max-width:600px;
+  margin:30px auto;
+  border:2px solid #c9a66b;
+  text-align:left;
+  font-size:18px;
+  line-height:1.8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 1 -->
+<div id="s1" class="section show">
+  <h1>You have a message 💌</h1>
+  <button onclick="go2()">Click</button>
+</div>
+
+<!-- 2 -->
+<div id="s2" class="section">
+  <h1>HAPPY VALENTINE DAY<br>Baby Gurl ❤️</h1>
+  <button onclick="go3()">You have a letter ✉️</button>
+</div>
+
+<!-- 3 -->
+<div id="s3" class="section">
+  <div class="envelope" onclick="go4()">
+    <div class="wax">OPEN</div>
+  </div>
+</div>
+
+<!-- 4 -->
+<div id="s4" class="section">
+  <div class="letter">
+    <p>
+      Lil One,<br><br>
+
+      Some moments deserve to be written, not spoken.<br><br>
+
+      This letter isn’t about a special day,  
+      it’s about someone who makes ordinary days  
+      feel a little softer and brighter.<br><br>
+
+      Your smile has a quiet magic,  
+      your presence feels comforting,  
+      and the way you exist so effortlessly  
+      is something truly rare.<br><br>
+
+      This isn’t meant to impress you,  
+      or ask for anything in return.  
+      It’s simply a reminder that you are appreciated,  
+      noticed, and valued more than you realize.<br><br>
+
+      Some people leave a mark without trying.  
+      You are one of them.<br><br>
+
+      Always,<br>
+      <b>Your Sunshine ☀️</b>
+    </p>
+
+    <button onclick="go5()">Tap for more ✨</button>
+  </div>
+</div>
+
+<!-- 5 -->
+<div id="s5" class="section">
+  <h2>
+    Hope you enjoyed your Valentine week 💗<br>
+    I tried my best to make it special.<br><br>
+    Love you.
+  </h2>
+</div>
+
+<script>
+function hideAll(){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('show'));
+}
+function go2(){ hideAll(); s2.classList.add('show'); }
+function go3(){ hideAll(); s3.classList.add('show'); }
+function go4(){ hideAll(); s4.classList.add('show'); }
+function go5(){ hideAll(); s5.classList.add('show'); }
+</script>
+
+</body>
+</html>
